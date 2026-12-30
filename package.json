@@ -67,5 +67,11 @@
     ],
     "coverageDirectory": "../coverage",
     "testEnvironment": "node"
+  },
+  "overrides": {
+    "glob": "^15.0.20",
+    "test-exclude": {
+      "minimatch": "^11.0.31"
+    }
   }
 }
